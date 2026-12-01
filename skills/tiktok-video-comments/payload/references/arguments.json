@@ -1,0 +1,66 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "aweme_id",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "作品id",
+      "descriptionEn": "Video id",
+      "example": "7304809083817774382",
+      "schema": {
+        "type": "string",
+        "description": "作品id/Video id",
+        "title": "Aweme Id"
+      }
+    },
+    {
+      "name": "cursor",
+      "in": "query",
+      "required": false,
+      "type": "integer",
+      "descriptionZh": "翻页游标",
+      "descriptionEn": "Page cursor",
+      "example": "",
+      "schema": {
+        "type": "integer",
+        "description": "翻页游标/Page cursor",
+        "default": 0,
+        "title": "Cursor"
+      }
+    },
+    {
+      "name": "count",
+      "in": "query",
+      "required": false,
+      "type": "integer",
+      "descriptionZh": "每页数量",
+      "descriptionEn": "Number per page",
+      "example": "",
+      "schema": {
+        "type": "integer",
+        "description": "每页数量/Number per page",
+        "default": 20,
+        "title": "Count"
+      }
+    },
+    {
+      "name": "current_region",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "当前地区",
+      "descriptionEn": "Current region",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "当前地区/Current region",
+        "default": "",
+        "title": "Current Region"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
